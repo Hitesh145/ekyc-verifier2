@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+
+# Virtual environments
+venv/
+.env/
+
+# models
+models/*.pth
+
+# Streamlit and FastAPI artifacts
+*.db
+*.sqlite
+*.json
+
+# OS and IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Jupyter and temp files
+.ipynb_checkpoints/
+*.bak
+*.tmp
+
+# Test files
+test*
+
+# Data files
+data/

@@ -1,0 +1,17 @@
+# Core backend
+fastapi==0.110.0
+uvicorn==0.29.0
+
+# Frontend
+streamlit==1.33.0
+requests==2.31.0
+
+# Deep learning
+torch==2.2.2
+facenet-pytorch==2.5.3
+numpy==1.26.4
+Pillow==10.2.0
+opencv-python==4.9.0.80
+
+# Optional utilities
+python-multipart==0.0.9  # for file uploads in FastAPI
